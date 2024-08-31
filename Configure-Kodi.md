@@ -3,3 +3,5 @@
   * Go in video library section
   * set database as "kodi_video"
   * ...restart kodi
+
+![image](https://github.com/user-attachments/assets/eab07c05-13e9-43e9-a862-be87fd404661)
