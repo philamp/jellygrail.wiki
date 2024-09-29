@@ -8,6 +8,7 @@
   * yes to save in to advancedsettings.xml
   * ...restart kodi
 
+## Configure medias
 * In kodi settings > Medias
   * Add movies -> fetch webdav path : virtual/movies
     * Use local scrapper
