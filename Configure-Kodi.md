@@ -28,7 +28,14 @@ or in userdata/advancedsettings.xml:
 * In kodi settings > Medias
   * Add movies -> fetch webdav path : virtual/movies
     * Use local scrapper
+    * Hit NO when asked for the first scan
   * Add shows-> fetch webdav path : virtual/shows
     * Use local scrapper
+    * Hit NO when asked for the first scan
+  * use the http://your-nas-ip:6502/kodi_scan call
+
+
 
 ![image](https://github.com/user-attachments/assets/eab07c05-13e9-43e9-a862-be87fd404661)
+
+When asked, 
