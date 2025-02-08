@@ -14,7 +14,7 @@ or in userdata/advancedsettings.xml:
 <advancedsettings>
   <videodatabase>
     <type>mysql</type>
-    <host>*172.22.2.2</host>
+    <host>172.22.2.2</host>
     <port>6503</port>
     <user>kodi</user>
     <pass>kodi</pass>
