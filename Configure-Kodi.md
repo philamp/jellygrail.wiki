@@ -8,6 +8,22 @@
   * yes to save in to advancedsettings.xml
   * ...restart kodi
 
+or in userdata/advancedsettings.xml:
+
+```
+<advancedsettings>
+  <videodatabase>
+    <type>mysql</type>
+    <host>*172.22.2.2</host>
+    <port>6503</port>
+    <user>kodi</user>
+    <pass>kodi</pass>
+    <name>kodi_video</name>
+  </videodatabase> 
+</advancedsettings>
+```
+
+
 ## Configure medias
 * In kodi settings > Medias
   * Add movies -> fetch webdav path : virtual/movies
