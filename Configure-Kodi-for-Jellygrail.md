@@ -29,10 +29,12 @@ _➢ Using https://github.com/abratchik/script.unlock.advancedsettings_
     * Open `script.unlock.advancedsettings-1.0.3.zip`
   * Open the plugin via `Add-on`/`My Add-ons`/`Programs` (or `All`) and hit `Run`
     * Go in video library section
-    * set database as 'kodi_video'
-    * set user as 'kodi'
-    * set password as 'kodi'
-    * set database type as `mysql`
+    * set database : 'kodi_video'
+    * set user : 'kodi'
+    * set password : 'kodi'
+    * set database type : `mysql`
+    * set host : your-nas-ip
+    * set port : 6503
     * answer `yes` when asked to save in advancedsettings.xml
   * ...restart Kodi
 
@@ -42,7 +44,7 @@ _➢ or in userdata/advancedsettings.xml:_
 <advancedsettings>
   <videodatabase>
     <type>mysql</type>
-    <host>172.22.2.2</host>
+    <host>your-nas-ip</host>
     <port>6503</port>
     <user>kodi</user>
     <pass>kodi</pass>
