@@ -27,11 +27,15 @@ _➢ or in userdata/advancedsettings.xml:_
 ## Configure medias
 * In kodi settings > Medias
 ![image](https://github.com/user-attachments/assets/eab07c05-13e9-43e9-a862-be87fd404661)
-  * Add movies -> fetch webdav path : virtual/movies
+  * Go to `manage sources` / `Videos...` / `Add videos`
+    * fetch webdav path : virtual/movies
     * Use local scrapper
+    * `This directory contains` : Movies
     * Hit NO when asked for the first scan
-  * Add shows -> fetch webdav path : virtual/shows
+  * Go to `manage sources` / `Videos...` / `Add videos`
+    * fetch webdav path : virtual/shows
     * Use local scrapper
+    * `This directory contains` : TV Shows
     * Hit NO when asked for the first scan
   * use the http://your-nas-ip:6502/kodi_scan call to force a first scan if needed
   * Disable the scan on startup:
