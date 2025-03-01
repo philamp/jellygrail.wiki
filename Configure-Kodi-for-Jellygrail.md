@@ -1,7 +1,10 @@
 ## Configure MariaDB connection
 _➢ Using https://github.com/abratchik/script.unlock.advancedsettings_
   * Install the add-on via `Add-on`/`Install from zip file`
-    * Open dav:// location
+    * Open `File Manager`/`Add source`/`Browse`/`Add network location`
+    * Choose WebDAV (HTTP)
+    * Type your NAS ip
+    * Type the specific Jellygrail port for webdav : 8085
     * Open folder `actual`/`kodi`/`software` 
     * Open `script.unlock.advancedsettings-1.0.3.zip`
   * Open the plugin via `Add-on`/`My Add-ons`/`Programs` (or `All`) and hit `Run`
@@ -38,7 +41,7 @@ Make sure you've restarted Kodi before going further.
 
 * In `Settings`/`Medias`
   * Go to `manage sources`/`Videos...`/`Add videos`
-    * Then go to `Browse`/`Add network location`
+    * Then go to `Browse`/`Add network location` (if not already done in above section)
       * Choose WebDAV (HTTP)
       * Type your NAS ip
       * Type the specific Jellygrail port for webdav : 8085
