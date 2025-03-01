@@ -8,8 +8,8 @@ On-the-fly RAR extract.   | ❌           | ❌             | ❌               
 File-System share fallback | ❌Media library / DLNA access only           | ❌Media library / DLNA access only             | N/A                         | ❌            | ✔️
 Subtitle management       | ✔️ | ✔️  | ✔️w/ kodi add-on or Bazarr  | 🟠            | ✔️with jellyfin add-on or kodi add-on
 Mobile streaming transcoding        | ✔️           | ✔️Including DoVi profile 5*              | ❌                          | N/A            | ✔️Including DoVi profile 5* 
-Remote&local storages merging  | ✔️           | ✔️   | ❌                          | N/A            | ✔️Also in WebDAV share fallback
+Remote&local storages merging  | ✔️           | ✔️   | ❌                          | N/A            | ✔️WebDAV share + Kodi Sync
 Open Source                | ❌           | ✔️             | ✔️                          | ❌            | ✔️
-Plays nearly every formats including BDMV & DVD ISOs  | ❌           | 🟠             | ✔️                       | ❌            | ✔️WebDAV share fallback
+Plays nearly every formats including BDMV & DVD ISOs  | ❌           | 🟠             | ✔️                       | ❌            | ✔️ WebDAV + Kodi Sync
 Own curated library with unlimited storage | ✔️           | ✔️   | ❌                          | ❌            | ✔️
 High-Quality audio passthrough to Soundbars etc. | 🟠           | ✔️**   | ✔️**                          | ❌            | ✔️**
