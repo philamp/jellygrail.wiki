@@ -92,6 +92,7 @@ This is important so that Jellygrail can trigger scans and send metadata to Kodi
 
 > [!TIP]
 > * You should make sure that your Kodi device has a fixed IP in your network.
+> * Verify that KODI_MAIN_URL is set to this IP in settings.env.
 > * Your Kodi device doesn't not have to be powered-on all the time as Jellygrail is waiting for it to be alive to send synchronization requests. 
 
 > [!CAUTION]
