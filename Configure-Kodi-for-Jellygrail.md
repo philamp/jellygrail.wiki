@@ -3,7 +3,6 @@
 > * You understand the risks using an experimental Kodi synchronisation tool that is not supported and not recommended. You should not submit any bugs to the XBMC team while using Jellygrail.
 > * Your Kodi datamodel version must be at least 131 (see : https://kodi.wiki/view/Databases), meaning your Kodi version should be at least v21.
 
-
 ## Configure MariaDB connection
 _➢ Using https://github.com/abratchik/script.unlock.advancedsettings_
   * Install the add-on via `Add-on`/`Install from zip file`
@@ -69,7 +68,7 @@ Make sure you've restarted Kodi before going further.
 
 * In `Settings`/`Medias`/`Library`
 ![image](https://github.com/user-attachments/assets/bec83de3-3c33-4a6e-af63-81818d05b7b7)
-  * Disable `Update library on startup`
+  * Disable `Update library on startup` (Automatically triggered by Jellygrail)
   * Enable `Ignore different versions on scan` (Automatically merged by Jellygrail SQL custom operations)
   * Disable `Ignore video extras on scan`
 * In `Settings`/`Medias`/`Videos`, disable all "Extract *" settings
@@ -92,7 +91,8 @@ This is important so that Jellygrail can trigger scans and send metadata to Kodi
 
 
 > [!TIP]
-You should make sure that your Kodi device has a fixed IP in your network.
+> * You should make sure that your Kodi device has a fixed IP in your network.
+> * Your Kodi device doesn't not have to be powered-on all the time as Jellygrail is waiting for it to be alive to send synchronization requests. 
 
 > [!CAUTION]
 You should make sure that your Kodi device IP is not exposed to the Internet (through any ports).
