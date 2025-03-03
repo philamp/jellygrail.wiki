@@ -1,6 +1,6 @@
 > [!CAUTION]
 > Before applying this guide make sure that:
-> * You understand the risks using an experimental Kodi synchronisation tool that is not supported and not recommended.
+> * You understand the risks using an experimental Kodi synchronisation tool that is not supported and not recommended. You should not submit any bugs to the XBMC team while using Jellygrail.
 > * Your Kodi datamodel version must be at least 131 (see : https://kodi.wiki/view/Databases), meaning your Kodi version should be at least v21.
 
 
